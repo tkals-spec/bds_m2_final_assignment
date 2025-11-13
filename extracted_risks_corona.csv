@@ -1,0 +1,20 @@
+company,ticker,date,risk_type,risk_description,sentiment
+"WEC Energy Group, Inc.",WEC,2020-11-03 14:00:00,macroeconomic,Rebound in economic activity in the region could impact results,neutral
+"WEC Energy Group, Inc.",WEC,2020-11-03 14:00:00,esg,CO2 emissions reduction and retiring coal generation may come with operational and cost challenges,negative
+Colgate-Palmolive Company,CL,2020-01-31 11:00:00,macroeconomic,"economic uncertainty in markets like Mexico, Brazil and India",neutral
+Colgate-Palmolive Company,CL,2020-01-31 11:00:00,other,headwinds from economic uncertainty,negative
+Viatris Inc.,VTRS,2020-08-07 10:30:00,regulatory,forward-looking statements are subject to risks and uncertainties that could cause future results or events to differ materially from today's projections,neutral
+Viatris Inc.,VTRS,2020-08-07 10:30:00,other,limits applicable to forward-looking statements,neutral
+The Procter & Gamble Company,PG,2020-01-23 08:30:00,macroeconomic,volatile macro and geopolitical landscape,neutral
+The Procter & Gamble Company,PG,2020-01-23 08:30:00,competition,competitive response to growth,negative
+"West Pharmaceutical Services, Inc.",WST,2020-04-23 09:00:00,macroeconomic,,neutral
+,WHR,2020-07-23 08:00:00,macroeconomic,COVID-19-related challenges and production disruptions,negative
+,WHR,2020-07-23 08:00:00,regulatory,unknown duration and potential impact of the COVID-19 pandemic,neutral
+Ecolab Inc.,ECL,2020-10-27 13:00:00,macroeconomic,COVID-related restrictions that yielded lower Institutional results,negative
+Ecolab Inc.,ECL,2020-10-27 13:00:00,macroeconomic,Second COVID-19 wave impacts reopenings,negative
+"Motorola Solutions, Inc.",MSI,2020-05-08 17:00:00,macroeconomic,"uncertainties surrounding the COVID-19 pandemic's severity, impact, and duration",negative
+"Motorola Solutions, Inc.",MSI,2020-05-08 17:00:00,geopolitical,pandemic bringing uncertainties,negative
+,LEG,2020-08-04 08:30:00,macroeconomic,,negative
+,LEG,2020-08-04 08:30:00,regulatory,,neutral
+"NRG Energy, Inc.",NRG,2020-02-27 09:00:00,macroeconomic,volatile market conditions,neutral
+"NRG Energy, Inc.",NRG,2020-02-27 09:00:00,regulatory,industry leading carbon reduction goals,neutral

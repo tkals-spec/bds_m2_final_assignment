@@ -1,0 +1,19 @@
+company,ticker,date,risk_type,risk_description,sentiment
+"Gilead Sciences, Inc.",GILD,2019-10-24 16:30:00,regulatory,"approval was based on the DISCOVER trial, which demonstrates that DESCOVY is just as effective as Truvada and offers advantages in bone and renal safety parameters.",neutral
+"Gilead Sciences, Inc.",GILD,2019-10-24 16:30:00,macroeconomic,risks and uncertainties that are beyond our control and could cause actual results to differ materially from these statements.,negative
+Texas Instruments Incorporated,TXN,2019-01-23 16:30:00,macroeconomic,market weakness we are currently experiencing,negative
+Texas Instruments Incorporated,TXN,2019-01-23 16:30:00,competition,increasing content in 5G,neutral
+Huntington Bancshares Incorporated,HBAN,2019-07-25 09:00:00,macroeconomic,,neutral
+Huntington Bancshares Incorporated,HBAN,2019-07-25 09:00:00,esg,,positive
+Emerson Electric Co.,EMR,2019-05-07 14:00:00,macroeconomic,moderating upstream oil and gas demand,negative
+Emerson Electric Co.,EMR,2019-05-07 14:00:00,supply_chain,distributor inventory destocking and slower consumer and certain other residential markets,neutral
+Emerson Electric Co.,EMR,2019-05-07 14:00:00,competition,slowdown in global discrete automation market,negative
+Schlumberger Limited,SLB,2019-01-18 08:30:00,macroeconomic,Russia-related decline in activity and revenue,negative
+Schlumberger Limited,SLB,2019-01-18 08:30:00,supply_chain,Increased mobilization costs impacting IDS internationally,negative
+Schlumberger Limited,SLB,2019-01-18 08:30:00,competition,Reduced pricing and activity in the OneStim hydraulic fracturing business in North America land,negative
+Abbott Laboratories,ABT,2019-04-16 23:00:00,macroeconomic,,neutral
+Verizon Communications Inc.,VZ,2019-01-29 08:30:00,regulatory,"Discussion of factors that may affect future results is contained in Verizon's filings with the SEC, which are available on our website.",neutral
+Verizon Communications Inc.,VZ,2019-01-29 08:30:00,macroeconomic,The effect has been fairly consistent throughout 2018 with the fourth quarter slightly higher due to seasonality in wireless volumes.,neutral
+"Simon Property Group, Inc.",SPG,2019-10-30 08:30:00,macroeconomic,retail bankruptcies,negative
+"Simon Property Group, Inc.",SPG,2019-10-30 08:30:00,macroeconomic,unfavorable FX impact due to the continuing strong U.S. dollar,negative
+,VIAB,2019-11-14 14:02:13,macroeconomic,issues in UK and Argentina,neutral
